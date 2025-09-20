@@ -1,0 +1,33 @@
+/* Navbar hover */
+.navbarNav .nav-link {
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.navbarNav .nav-link:hover {
+  color: #0d6efd !important;
+  transform: translateY(-2px);
+}
+
+/* Categories */
+.categories li {
+  color: #fff !important;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.categories li:hover {
+  color: #0d6efd !important;
+  transform: translateY(-2px);
+}
+
+/* Social Media */
+.socialIcons a {
+  color: #fff;
+  margin: 0 10px;
+  font-size: 1.3rem;
+  transition: all 0.3s ease;
+}
+
+.socialIcons a:hover {
+  color: #0d6efd;
+  transform: scale(1.2);
+}
